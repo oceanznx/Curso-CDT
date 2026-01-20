@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vocação</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+</head>
+<body>
+    <img class="gradient" src="gradient.png" alt="gradient">
+    <div class="blur"></div>
+
+    <div class="cabeçalho">
+        <header>
+            <h2 data-aos="fade-down" data-aos-duration="1500">
+
+                <img src="Vocacao-logo.png" alt="vocação">
+
+            </h2>
+
+            <!-- Menu Hambúrguer -->
+            <div data-aos="fade-down" data-aos-duration="2000" class="menu-hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <nav class="menu">
+                <a data-aos="fade-down" data-aos-duration="2000" href="https://wa.me/5511943589278?text=Participe">Contato</a>
+                <a data-aos="fade-down" data-aos-duration="2500" href="https://www.vocacao.org.br/para-jovens/quero-cursos">Cursos</a>
+                <a data-aos="fade-down" data-aos-duration="3000" href="https://www.vocacao.org.br/">Instituição</a>
+            </nav>
+
+            <a data-aos="fade-down" data-aos-duration="1500" href="https://codigodatransformacao.bitrix24.site/" class="button">Inscreva-se</a>
+        </header>
+    </div>
+
+<main>
+    <div class="conteudo">
+        <div data-aos="fade-zoom-in"
+             data-aos-easing="ease-in-back"
+             data-aos-delay="300"
+             data-aos-offset="0" data-aos-duration="1500" class="tag-box">
+            <div class="tag">Programação &wedbar;</div>
+        </div>
+
+        <h1 data-aos="fade-zoom-in"
+            data-aos-easing="ease-in-back"
+            data-aos-delay="300"
+            data-aos-offset="0" data-aos-duration="2000">Código da Transform<span class="amarelo">&lt;Ação&gt;</span></h1>
+<hr data-aos="fade-zoom-in"
+           data-aos-easing="ease-in-back"
+           data-aos-delay="300"
+           data-aos-offset="0" data-aos-duration="2400">
+
+        <p data-aos="fade-zoom-in"
+           data-aos-easing="ease-in-back"
+           data-aos-delay="300"
+           data-aos-offset="0" data-aos-duration="2700" class="descricao">
+          <strong class="first">Preparamos este espaço com dedicação para vocês.</strong><br>
+          <br>
+Aqui estão disponíveis atividades de reforço que possibilitam avaliar os conhecimentos adquiridos em Programação, revisar os conteúdos estudados e fortalecer ainda mais o aprendizado, de forma organizada e respeitando o ritmo de cada estudante. Vamos começar?
+        </p>
+
+        <div data-aos="fade-zoom-in"
+             data-aos-easing="ease-in-back"
+             data-aos-delay="300"
+             data-aos-offset="0" data-aos-duration="3000" class="botao">
+            <a href="home.html" class="logar">Vamos!</a>
+        </div>
+    </div>
+
+    <spline-viewer data-aos="fade-zoom-in"
+                    data-aos-easing="ease-in-back"
+                    data-aos-delay="300"
+                    data-aos-offset="0" data-aos-duration="2000" class="robo"
+                    url="https://prod.spline.design/HBEH7nnpLpZ9Q9M2/scene.splinecode"></spline-viewer>
+</main>
+
+<script type="module" src="https://unpkg.com/@splinetool/viewer@1.11.5/build/spline-viewer.js"></script>
+<script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+<script>
+    AOS.init();
+
+    const menuHamburger = document.querySelector('.menu-hamburger');
+    const menu = document.querySelector('.menu');
+
+    menuHamburger.addEventListener('click', () => {
+        menu.classList.toggle('active');
+        menuHamburger.classList.toggle('open');
+    });
+</script>
+</body>
+</html>
